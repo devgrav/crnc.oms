@@ -10,11 +10,6 @@
 
 [Исходник обзорной схемы в LikeC4](docs/architecture/Architecture.c4).
 
-Ранние схемы проекта: [целевая архитектура](https://drive.google.com/file/d/1V3LICO6g1Y_IZgy9wiEEKMN0E_8Kywdr/view?usp=sharing) и [архитектура на момент первоначального описания](https://drive.google.com/file/d/1z1-QxWtNgxWUajpQKzBTFMMKuy1Zn331/view?usp=sharing).
-
-### Карта контекстов и Event Storming
-https://miro.com/app/board/o9J_kvzn5yA=/
-
 ### Модуль безопасности
 Модуль включает в себя авторизацию, управление ролями пользователей и управление пользователями в виде CRUD операций. 
 Создание/редактирование пользователя включает в себя изменение персональных данных, учетных данных, добавление фотографии.   
